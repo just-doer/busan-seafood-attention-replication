@@ -17,6 +17,7 @@ Project notes in `docs/` and `logs/` are written in Korean. Paper outputs in `ou
 | `docs/` | `research_design.md` (design, H1–H3), `hypotheses_H4plus.md` (preregistered H4–H6), `data_dictionary.md`. |
 | `logs/` | `confirm_hash.txt` (confirmation-file hashes), `deviations.md` (clarifications before opening the confirmation sample; departures), `results_log.md`, `data_audit.md`, `open_issues.md` (decisions), `h4_candidates.md` (discovery patterns P1–P7), Codex review records, `api_calls.jsonl` (API call log, keys redacted). |
 | `output/paper/` | Paper tables T1–T5 (CSV, LaTeX), figures F1–F3 (PNG, PDF), `captions.md`. |
+| `LICENSE` | MIT License for the code. |
 | `data/` | Empty folders (`raw`, `interim`, `final`). The code fills them. |
 
 Not included: `data/` contents (raw downloads and built panels), `.env` (API keys), console run logs (`logs/run/`), and the stage outputs other than `output/paper/` (`output/discovery`, `output/confirm`, `output/robust`, `output/exploratory`), which the code regenerates.
@@ -83,3 +84,7 @@ The random seed is `seed` in `config.yaml`. Shuffles, permutations and model fit
 ## Data sources
 
 Ministry of Oceans and Fisheries daily consignment sales (data.go.kr 15102791, 15102794); Korea Exchange prices via pykrx and FinanceDataReader; OpenDART; BigKinds (Korea Press Foundation); Naver DataLab; Ministry of Oceans and Fisheries and Korea Policy Briefing (briefings); KAMIS retail prices (data.go.kr 15156065, exploratory only). Use is subject to each provider's terms.
+
+## License
+
+Code: MIT License. Data are from public sources listed in the paper and are subject to their original terms.
