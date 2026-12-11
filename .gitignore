@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/raw/*
+data/interim/*
+data/final/*
+!data/**/.gitkeep
+logs/run/
+output/discovery/
+output/confirm/
+output/robust/
+output/exploratory/

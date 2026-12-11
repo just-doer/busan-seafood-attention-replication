@@ -1,0 +1,36 @@
+\begin{table}[htbp]
+\centering
+\begin{threeparttable}
+\caption{Table 1. Descriptive statistics, discovery and confirmation samples}
+\label{tab:T1_descriptives}
+\small
+\begin{tabular}{lllrrrrrr}
+\toprule
+Panel & Variable & Sample & N & Mean & SD & Min & Median & Max \\
+\midrule
+A. Auction prices & $\Delta$log price (series-day) & Discovery 2019--2022 & 163,543 & 0.0001 & 0.4785 & -6.4124 & -0.0019 & 6.6584 \\
+ &  & Confirmation 2023--2025 & 120,602 & 0.0000 & 0.5119 & -5.9913 & -0.0022 & 6.0855 \\
+ & Volume (tonnes, series-day) & Discovery 2019--2022 & 163,543 & 9.7705 & 33.0148 & 0.0001 & 1.2100 & 1408.2940 \\
+ &  & Confirmation 2023--2025 & 120,602 & 9.0405 & 35.3040 & 0.0003 & 1.1980 & 4304.9683 \\
+\addlinespace
+B. Attention (daily) & News articles, analysis set & Discovery 2019--2022 & 1,461 & 3.3265 & 11.9371 & 0.0000 & 1.0000 & 245.0000 \\
+ &  & Confirmation 2023--2025 & 1,096 & 18.5794 & 52.4255 & 0.0000 & 3.0000 & 789.0000 \\
+ & News articles, all & Discovery 2019--2022 & 1,461 & 3.4497 & 12.7025 & 0.0000 & 1.0000 & 265.0000 \\
+ &  & Confirmation 2023--2025 & 1,096 & 19.6943 & 56.2325 & 0.0000 & 3.0000 & 848.0000 \\
+ & Abnormal news attention (z) & Discovery 2019--2022 & 1,454 & -0.0000 & 1.0000 & -6.7878 & -0.0898 & 23.1443 \\
+ &  & Confirmation 2023--2025 & 1,096 & 0.3945 & 3.1725 & -14.2155 & -0.0555 & 55.6878 \\
+ & Abnormal search attention (z) & Discovery 2019--2022 & 1,454 & 0.0000 & 1.0000 & -7.3987 & -0.0874 & 30.1080 \\
+ &  & Confirmation 2023--2025 & 1,096 & 1.0074 & 24.4618 & -397.0097 & 0.0432 & 666.9712 \\
+\addlinespace
+C. Listed seafood firms & Daily stock return & Discovery 2019--2022 & 10,857 & 0.0004 & 0.0302 & -0.2164 & 0.0000 & 0.3000 \\
+ &  & Confirmation 2023--2025 & 7,939 & 0.0004 & 0.0269 & -0.2829 & 0.0000 & 0.3000 \\
+ & Market index return & Discovery 2019--2022 & 10,857 & 0.0002 & 0.0129 & -0.1171 & 0.0008 & 0.0920 \\
+ &  & Confirmation 2023--2025 & 7,939 & 0.0009 & 0.0122 & -0.1130 & 0.0011 & 0.0734 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Notes:} Main-set series (species $\times$ product state) of the national fish auction data: 116 series in the discovery sample and 116 in the confirmation sample; $\Delta$log price is the change from the previous trading day within a series (gap $\leq$ 7 days), computed within each sample. Abnormal attention is the residual of an AR(7) model with day-of-week effects estimated on 2019--2022 and applied with fixed coefficients; z = residual / discovery-sample SD. Search attention is the Naver search index; news attention counts BigKinds articles. Firms: 11 listed seafood firms; market return is KOSPI (KOSDAQ for the KOSDAQ-listed firm). The confirmation sample was locked until the hypotheses were registered.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

@@ -1,0 +1,61 @@
+\begin{table}[htbp]
+\centering
+\begin{threeparttable}
+\caption{Table 5. Robustness checks (auxiliary analyses)}
+\label{tab:T5_robustness}
+\small
+\begin{tabular}{p{3.2cm}p{2.6cm}p{3.2cm}p{1.6cm}p{5.6cm}}
+\toprule
+Check & Hypothesis & Result under registered rule & Same as confirmatory verdict & Key statistics \\
+\midrule
+$\Delta$log price winsorised at 1\%/99\% & H1 & Not supported & Yes & search $\Sigma$$\beta$ -0.00003 (SE 0.00028); news $\Sigma$$\beta$ +0.00032 (SE 0.00105) \\
+ & H4 & Supported & Yes & search 90\% CI [-0.0011, +0.0016], min. bound 0.0016; news 90\% CI [-0.0043, +0.0035], min. bound 0.0043 \\
+\addlinespace
+Weekly aggregation$^\dagger$ & H1 & Not supported & Yes & search $\Sigma$$\beta$ -0.00038 (SE 0.00070); news $\Sigma$$\beta$ +0.00006 (SE 0.00225) \\
+ & H4 & Not supported (insufficient precision) & No & search 90\% CI [-0.0054, +0.0073], min. bound 0.0073; news 90\% CI [-0.0119, +0.0103], min. bound 0.0119 \\
+\addlinespace
+Busan vs other regions (weekly) & Auxiliary (all weeks) & Descriptive (no registered hypothesis) &  & Busan $-$ other: news -0.0049 (p 0.026), search +0.0012 (p 0.032) \\
+ & Auxiliary (outside windows) & Descriptive (no registered hypothesis) &  & Busan $-$ other: news -0.0067 (p 0.131), search +0.0024 (p 0.104) \\
+\addlinespace
+Product states pooled & H1 & Not supported & Yes & search $\Sigma$$\beta$ +0.00009 (SE 0.00052); news $\Sigma$$\beta$ -0.00009 (SE 0.00192) \\
+ & H4 & Not supported (insufficient precision) & No & search 90\% CI [-0.0013, +0.0014], min. bound 0.0014; news 90\% CI [-0.0040, +0.0059], min. bound 0.0059 \\
+\addlinespace
+News measure: all articles & H1 & Not supported & Yes & search $\Sigma$$\beta$ -0.00004 (SE 0.00031); news $\Sigma$$\beta$ +0.00042 (SE 0.00114) \\
+ & H4 & Supported & Yes & search 90\% CI [-0.0012, +0.0017], min. bound 0.0017; news 90\% CI [-0.0044, +0.0042], min. bound 0.0044 \\
+ & H2 & Not supported & Yes & event CAR min. Holm p 0.93; negative main effects (Holm p $<$ 0.05): 0; negative $\times$ coastal share: 0 \\
+ & H3 & Not supported (firm part) & Yes & attention $\times$ briefing day with Holm p $<$ 0.05: 0 positive, 4 negative of 6 \\
+ & H5 & Not supported (partial: no relation outside windows holds) & Yes & event CARs p $<$ 0.05: 0 of 4; outside-window min. Holm p 1.00 \\
+ & H6 & Not supported & Yes & news cum7 $\times$ log assets +0.00001 (SE 0.00013, p 0.92) \\
+\addlinespace
+Placebo: frozen series & H1 & Not supported &  & search $\Sigma$$\beta$ -0.00157 (SE 0.00261); news $\Sigma$$\beta$ -0.00084 (SE 0.00427) \\
+ & H4 & Not supported (insufficient precision) &  & search 90\% CI [-0.0197, +0.0080], min. bound 0.0197; news 90\% CI [-0.0077, +0.0376], min. bound 0.0376 \\
+\addlinespace
+Placebo: 1,000 pseudo-event dates & Event CARs (H2, H5) & Empirical p $<$ 0.05 in 0 of 4 &  & Percentiles 0.21, 0.20, 0.82, 0.23; empirical p 0.36--0.41 \\
+\addlinespace
+Excluding Dongwon Industries (holding co.) & H2 & Not supported & Yes & event CAR min. Holm p 0.75; negative main effects (Holm p $<$ 0.05): 0; negative $\times$ coastal share: 0 \\
+ & H3 & Not supported (firm part) & Yes & attention $\times$ briefing day with Holm p $<$ 0.05: 0 positive, 3 negative of 6 \\
+ & H5 & Not supported (partial: no relation outside windows holds) & Yes & event CARs p $<$ 0.05: 0 of 4; outside-window min. Holm p 1.00 \\
+ & H6 & Not supported & Yes & news cum7 $\times$ log assets +0.00004 (SE 0.00014, p 0.78) \\
+\addlinespace
+Excluding Dongwon F\&B & H2 & Not supported & Yes & event CAR min. Holm p 1.00; negative main effects (Holm p $<$ 0.05): 0; negative $\times$ coastal share: 0 \\
+ & H3 & Not supported (firm part) & Yes & attention $\times$ briefing day with Holm p $<$ 0.05: 0 positive, 4 negative of 6 \\
+ & H5 & Not supported (partial: no relation outside windows holds) & Yes & event CARs p $<$ 0.05: 0 of 4; outside-window min. Holm p 0.98 \\
+ & H6 & Not supported & Yes & news cum7 $\times$ log assets +0.00002 (SE 0.00012, p 0.86) \\
+\addlinespace
+KOSPI index for all firms & H2 & Not supported & Yes & event CAR min. Holm p 0.98; negative main effects (Holm p $<$ 0.05): 0; negative $\times$ coastal share: 0 \\
+ & H3 & Not supported (firm part) & Yes & attention $\times$ briefing day with Holm p $<$ 0.05: 0 positive, 3 negative of 6 \\
+ & H5 & Not supported (partial: no relation outside windows holds) & Yes & event CARs p $<$ 0.05: 0 of 4; outside-window min. Holm p 1.00 \\
+ & H6 & Not supported & Yes & news cum7 $\times$ log assets +0.00000 (SE 0.00013, p 1.00) \\
+\addlinespace
+H3 by briefing regime & H3 (price, daily-briefing period) & Not supported (price part) & Yes & search interaction $\Sigma$ +0.0024 (Holm p 0.19); news interaction $\Sigma$ +0.0041 (Holm p 0.38) \\
+ & H3 (price, weekly-briefing period) & Not supported (price part) & Yes & search interaction $\Sigma$ -0.0036 (Holm p 0.96); news interaction $\Sigma$ -0.0957 (Holm p 0.08) \\
+ & H3 (firm, daily-briefing period) & Not supported (firm part) & Yes & attention $\times$ briefing day with Holm p $<$ 0.05: 0 positive, 3 negative of 6; 225 briefing days \\
+ & H3 (firm, weekly-briefing period) & Not supported (firm part) & Yes & attention $\times$ briefing day with Holm p $<$ 0.05: 0 positive, 0 negative of 6; 86 briefing days \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Notes:} All checks use the confirmation sample (2023--2025) and are auxiliary: they do not change the preregistered verdicts in Table 2. Each row applies the registered decision rule to the estimates of the check; 'Same as confirmatory verdict' compares with Table 2 (for H3, with the price or firm part). Placebo and Busan rows are not compared. $^\dagger$ Weekly coefficients are per 1 SD of weekly abnormal attention (this week and last week) and are not on the scale of the $\pm$0.005 daily bound. The placebo uses frozen series only because the auction data do not identify imported products. The main specification already uses the KOSDAQ index for the KOSDAQ-listed firm, so the index check uses KOSPI for all firms. Daily-briefing period: 2023-06-15 to 2024-05-21; weekly: from 2024-05-22.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

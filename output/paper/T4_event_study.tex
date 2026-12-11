@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\begin{threeparttable}
+\caption{Table 4. Event study: cumulative abnormal returns of listed seafood firms}
+\label{tab:T4_event_study}
+\small
+\begin{tabular}{llrrrrrrrr}
+\toprule
+Event & Window & Portfolio CAR (\%) & t & p & Holm p & Firm CARs $<$ 0 & Cross-sect. p & Pseudo-event pct. & Pseudo-event p \\
+\midrule
+IAEA report (2023-07-04) & [-1, 1] & -1.61 & -0.97 & 0.335 & 0.933 & 9/11 & 0.020 & 0.21 & 0.406 \\
+ & [0, 5] & -2.82 & -1.20 & 0.233 & 0.933 & 8/11 & 0.017 & 0.20 & 0.361 \\
+\addlinespace
+Discharge start (2023-08-24) & [-1, 1] & +1.75 & +1.02 & 0.309 & 0.933 & 4/11 & 0.288 & 0.82 & 0.370 \\
+ & [0, 5] & -2.59 & -1.07 & 0.288 & 0.933 & 8/11 & 0.100 & 0.23 & 0.396 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Notes:} Market-model event study for 11 listed seafood firms; firm-level market models estimated over trading days [-250, -30] relative to each event (221 days). Portfolio CAR is the equal-weighted average; its t-statistic uses the standard deviation of the portfolio abnormal return in the estimation window (Brown--Warner crude dependence adjustment, 220 df); Holm p adjusts over the four tests (H2). The cross-sectional test (auxiliary) ignores cross-firm correlation. Pseudo-event columns (robustness, not part of the verdict): 1,000 dates drawn with replacement from 583 confirmation-sample trading days more than 14 days from either event; pct. is the share of pseudo-event CARs at or below the actual CAR, and p is the two-sided empirical p-value.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

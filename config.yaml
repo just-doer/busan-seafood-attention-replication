@@ -1,0 +1,153 @@
+# 연구 전역 설정. 모든 스크립트는 src.common.load_config()로 읽는다.
+seed: 42
+
+period:
+  start: "2019-01-01"
+  end: "2025-12-31"
+
+split:
+  # 이 날짜 이상은 확인 표본. docs/hypotheses_H4plus.md 커밋 전에는 분석·시각화·기술통계 금지 (CLAUDE.md 규칙 1)
+  date: "2023-01-01"
+
+attention:
+  # 네이버 데이터랩 검색어 트렌드: 웹 엑셀로 확정 (data/raw/naver/, API는 예비용). 그룹명 -> 검색어 목록.
+  # 주 관심 지표 (2026-12-10 연구자 결정, open_issues #13): 세 단어를 한 주제어로 묶은 조회.
+  # 주제어 안의 검색어 목록은 엑셀에 적혀 있지 않아 연구자 설명을 그대로 적는다.
+  naver_main_groups:
+    처리수관심: ["오염수", "처리수", "수산물 방사능"]
+  # 보조 지표: 단어별 세 그룹을 한 조회에서 함께 정규화 ('오염수'가 척도를 정함).
+  naver_groups:
+    오염수: ["오염수"]
+    처리수: ["처리수"]
+    수산물 방사능: ["수산물 방사능"]
+
+  # 빅카인즈 뉴스 (2026-12-10 연구자 다운로드, data/raw/bigkinds/NewsResult_<시작>-<끝>.xlsx).
+  # 검색어는 연구자가 알려 준 그대로. 다운로드 파일당 건수 한도가 있어 기간을 나눠 받는다.
+  bigkinds:
+    query: "(오염수 OR 처리수) AND (수산물 OR 해산물 OR 수산업 OR 어민)"
+    file_row_limit: 20000
+    # 주 지표 열 (2026-12-10 연구자 결정, open_issues #19): 빅카인즈 '분석제외 여부' 표시 기사를 뺀 일별 기사 수.
+    # n_news(표시 기사 포함 전부)는 강건성 검정용 보조 열로 남긴다.
+    main_count: n_news_analysis
+
+market_index:
+  # FinanceDataReader 심볼. 사건연구 시장모형의 시장 수익률. (한국은행 ECOS 대조는 추후)
+  KOSPI: KS11
+  KOSDAQ: KQ11
+
+firm_sample:
+  # 연구자 결정 (2026-12-10, logs/open_issues.md #7). 후보: data/interim/firm_candidates.csv (src.01_collect.firms)
+  # 여기 적지 않은 후보는 포함한다.
+  include_confirmed:  # 연구자가 포함을 명시적으로 확인한 주요제품 기준(tier B) 후보
+    "011150": "CJ씨푸드 - 포함 확인 (2026-12-10)"
+    "025870": "신라에스지 - 포함 확인 (2026-12-10)"
+  exclude:
+    "208140": "정다운 - 오탐 (오리 가공, '훈연육'이 '연육' 키워드에 걸림)"
+    "007310": "오뚜기 - 수산 비중 작음"
+    "0013V0": "삼진식품 - 2025-12-22 상장, 추정 기간 부족"
+    "188040": "바이오포트 - 2025-05-16 상장, 추정 기간 부족"
+    "267060": "명진홀딩스 - 주분석 제외: 코넥스 종목으로 거래 공백이 큼, 2023-04-18 상장폐지로 확인 기간(2023~)을 채우지 못함 (2026-12-10 결정)"
+  add:  # 규칙 기반 후보 밖에서 추가
+    "049770": {name: "동원F&B", is_holding: false, end: "2025-07-31", note: "상장폐지일까지 포함 (생존편향 방지)"}
+    "006040": {name: "동원산업", is_holding: true, note: "지주회사. 주분석 포함 + 제외 분석"}
+
+analysis_unit:
+  # 2026-12-10 연구자 결정 (logs/open_issues.md #16). 모듈: src/02_build/panel_species.py
+  # 주 분석: 일 × 어종 × 어종상태, 전국 합산 -> data/final/panel_species_daily.parquet
+  # 부산 비교: 주 × 어종 × 어종상태 × is_busan_region -> data/final/panel_species_weekly_region.parquet
+  # 단가 = 총판매액(위판금액) 합 / 물량(위판중량, kg) 합. 두 합이 모두 0보다 클 때만 정의, 그날을 '거래 있는 날'로 센다.
+  # main_set = Y: 2019–2022 달력일 중 거래 없는 날 비율이 아래 값 이하인 어종×어종상태 (판정은 2019–2022 자료로만).
+  main_set_max_missing: 0.10
+  week_start: MON  # 주는 월요일 시작. 표본 경계 주(2022-12-26)는 sample별로 나눈다.
+
+paths:
+  raw: data/raw
+  interim: data/interim
+  final: data/final
+  tables: output/tables
+  figures: output/figures
+  logs: logs
+  discovery_out: output/discovery
+  confirm_out: output/confirm
+  robust_out: output/robust
+  paper_out: output/paper
+  exploratory_out: output/exploratory
+
+confirm:
+  # 06_confirm (TASK_06). 사전등록 docs/hypotheses_H4plus.md (커밋 17dff1c, OSF 6cg8k) + logs/deviations.md "사전등록 보완(결과 확인 전)".
+  events: ["2023-07-04", "2023-08-24"]      # H4·H5 사건일 (inputs/events.csv E2, E3)
+  event_window_days: 7                       # 사건 창: 각 사건일 ±7 달력일
+  tost_bound: 0.005                          # H4 동등성 경계 (로그 단가 변화, 관심 1 SD당)
+  alpha: 0.05
+  market_model_est: ["2021-01-01", "2022-12-31"]   # 일별 AR 패널용 시장모형 추정 (발견 단계의 '앞 2년 추정'과 같은 구조)
+  event_est_window: [-250, -30]              # 사건연구 추정창 (사건일 기준 거래일)
+  car_windows: [[-1, 1], [0, 5]]
+  n_perm_regression: 500                     # 기업 회귀 순열 p (발견 단계와 같음)
+
+robust:
+  # 07_robust (TASK_07, 2026-12-11). 모두 보조 분석: 사전등록 판정(output/confirm/T32)을 바꾸지 않는다. 확인 표본(2023–2025).
+  winsor: [0.01, 0.99]          # ① dlogp 상하위 1% 윈저라이즈 (확인 표본 가격 행 전체의 분위수)
+  frozen_state_code: "30"       # ⑥ 위약 어종: 냉동. 수입 구분은 자료에 없어 하지 않음 (open_issues #23)
+  frozen_max_missing: 0.50      # 냉동 계열 선정: 2019–2022 거래 없는 날 비율 ≤ 0.50 (main_set 기준 0.10을 넘는 냉동 계열이 없음)
+  n_pseudo_events: 1000         # ⑥ 무작위 가짜 사건일 수 (복원 추출, seed)
+  holding_code: "006040"        # ⑦ 동원산업 (지주회사)
+  dongwon_fb_code: "049770"     # ⑦ 동원F&B
+
+trust_signals:
+  # H3 신뢰 신호 (TASK_06-0, 2026-12-10 연구자 결정 open_issues #22). 모듈: src/06_confirm/trust_signals.py
+  # 주 지표: 정례 '후쿠시마 원전 오염수 방류 (관련 일일/대응) 브리핑'. 해수부 보도자료 게시판에서 모으고,
+  # 게시판에 없는 회차는 정책브리핑(korea.kr)에서 찾는다. 거기도 없으면 missing (추측 금지).
+  period: ["2023-01-01", "2025-12-31"]
+  request_delay_sec: 1.5     # 요청 사이 간격
+  mof_board: {menuSeq: 971, bbsSeq: 10, title_query: "브리핑"}
+  korea_kr_query: "오염수 방류 브리핑"
+  # 일일 → 주 1회 전환 (H3 보조 분석): 225차(2024-05-13, 해수부 게시판 docSeq 56963) 본문
+  # "기존에 주 2회 대면, 주 3회 서면으로 진행되던 일일 브리핑을 다음주부터 주 1회, 수요일 서면 브리핑으로 변경".
+  # 전환일 = effective_from 이후 첫 정례 브리핑 날짜 (common.weekly_switch_date)
+  weekly_switch: {announce_briefing_no: 225, announce_date: "2024-05-13", effective_from: "2024-05-20"}
+  korea_kr_agency_order: ["해양수산부", "국무조정실", "원자력안전위원회"]   # 같은 회차가 여러 기관에 있으면 이 순서로 고른다
+  # 보조 분석용 별도 발표 (해역 조사 결과 보도자료 3건, 연구자 지정). 키: 해수부 게시판 docSeq
+  adhoc_releases:
+    "51166": "2022년 연안해역 방사능농도, 후쿠시마 원전 사고 전과 유사한 수준"
+    "52949": "원전 오염수 방류 이후 첫 조사(8.25) 실시, 우리 해역 안전에 이상 없음"
+    "62385": "북한 평산 우라늄공장 폐수 우려 관련, 방사능·중금속 분석 결과 이상 없음 확인"
+
+discover:
+  # 05_discover (TASK_05, 2026-12-10). 발견 표본만 (src/loader.py). 하이퍼파라미터는 미리 고정하고 조정하지 않는다.
+  attention_lags: 7          # 0..7일 시차, 누적은 t-6..t 7일 합
+  max_gap_days: 7            # 가격 변화: 직전 거래일과 날짜 간격이 이보다 크면 뺀다
+  cv_first_test_month_price: "2020-01"   # 월 단위 확장 창: 이전 모든 달로 학습, 다음 한 달로 시험
+  cv_first_test_month_firm: "2021-07"
+  n_shuffle_price: 10        # 관심 변수 날짜 셔플 반복
+  n_shuffle_firm: 50
+  n_perm_regression: 500     # 관심×비중 회귀의 셔플 반복
+  market_model_est: ["2019-01-01", "2020-12-31"]
+  market_model_ar: ["2021-01-01", "2022-12-31"]
+  exclude_e1_window: ["2021-04-06", "2021-04-20"]  # 극단일 제외 강건성 (E1 2021-04-13 ± 7일, --exclude-e1)
+  lgbm:
+    n_estimators: 300
+    learning_rate: 0.03
+    num_leaves: 31
+    min_child_samples: 200
+    subsample: 0.8
+    subsample_freq: 1
+    colsample_bytree: 0.8
+    verbose: -1
+  lgbm_firm:
+    n_estimators: 200
+    learning_rate: 0.03
+    num_leaves: 15
+    min_child_samples: 50
+    subsample: 0.8
+    subsample_freq: 1
+    colsample_bytree: 0.8
+    verbose: -1
+
+
+# KAMIS 소매가격 (공공데이터포털 15156065, TASK_09 탐색적). 품목코드: 611 고등어, 613 갈치, 614 조기, 615 명태, 616 삼치,
+# 619 물오징어, 638 마른멸치, 641 김, 653 전복 (2019·2021·2023·2025 시험 호출에서 확인한 수산물 부류 600 품목 중).
+kamis:
+  start: "2019-01-01"
+  end: "2025-12-31"
+  items: [611, 613, 614, 615, 616, 619, 638, 641, 653]
+  sleep_sec: 0.5

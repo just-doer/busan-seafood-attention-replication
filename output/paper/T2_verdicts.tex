@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\begin{threeparttable}
+\caption{Table 2. Summary of preregistered hypothesis tests}
+\label{tab:T2_verdicts}
+\small
+\begin{tabular}{p{1.6cm}p{3.6cm}p{3.4cm}p{4.6cm}p{2.4cm}}
+\toprule
+Hypothesis & Prediction & Decision rule (preregistered) & Primary statistics & Verdict \\
+\midrule
+H1 & Price path: higher risk attention lowers auction prices & Cumulative effect of lags 0--7 $<$ 0, Holm (2) p $<$ 0.05 & Search -0.00006 (SE 0.00028); news +0.00047 (SE 0.00103); Holm p = 1.00, 1.00 & Not supported \\
+\addlinespace
+H2 & Firm-value path: attention lowers abnormal returns, more so for firms with a high domestic fresh-seafood sales share & (Event CAR $<$ 0 or attention main effect $<$ 0) and attention $\times$ coastal/aquaculture share $<$ 0, Holm-adjusted & Portfolio CAR p = 0.23--0.34; no negative main effect with Holm p $<$ 0.05; interaction Holm p = 1.00 (all six) & Not supported \\
+\addlinespace
+H3 & Trust signal: government test-result briefings weaken the H1 and H2 effects & Price: attention $\times$ briefing-day $>$ 0 (Holm) with negative base effect; firms: same with 6 attention measures & Price interaction sums: search +0.00267 (Holm p 0.13), news +0.00072 (Holm p 0.86); firm interactions significant only with negative sign (4 of 6) & Not supported \\
+\addlinespace
+H4 & Outside event windows ($\pm$7 days), the effect of 1 SD of abnormal attention on daily log prices lies within $\pm$0.005 & TOST at 5\% on the cumulative effect of lags 0--7; both attention measures & Search 90\% CI [-0.0012, +0.0017], p\_TOST $<$ 0.001; news 90\% CI [-0.0043, +0.0043], p\_TOST 0.028 & Supported \\
+\addlinespace
+H5 & Event concentration: abnormal returns differ from zero in the event windows but are unrelated to attention outside them & All 4 event CARs p $<$ 0.05 and all 6 attention effects outside windows Holm p $\geq$ 0.05 & Event CARs with p $<$ 0.05: 0 of 4; outside-window min. Holm p = 1.00 & Not supported (partial: no relation outside windows holds) \\
+\addlinespace
+H6 (exploratory) & The return decline after 7-day news attention is smaller for larger firms & Attention $\times$ standardised log assets $>$ 0, p $<$ 0.05 & +0.00002 (SE 0.00013, p = 0.91) & Not supported \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Notes:} Confirmation sample 2023--2025. H1--H3 follow the research design; H4--H6 were registered (OSF, https://osf.io/6cg8k; commit 17dff1c) before the confirmation sample was opened, and operational definitions and decision rules were fixed in a pre-result supplement (commit b43ddd5). No change was made after the data were opened. Attention effects are per 1 discovery-sample SD. Price models: series FE, month and day-of-week dummies, volume shock, two-way clustered SE (series, date). Firm models: OLS with date-clustered SE. An independent replication (Codex) reproduced all six verdicts (maximum absolute difference in primary statistics 4.4e-13).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

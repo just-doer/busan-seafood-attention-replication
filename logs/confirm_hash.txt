@@ -1,0 +1,10 @@
+# 확인 표본 파일 SHA-256 (python -m src.04_split.split, 2026-12-10)
+# split.date = 2023-01-01; 형식: sha256  행수  경로
+# 이 파일은 docs/hypotheses_H4plus.md 커밋 전까지 확인용 파일이 바뀌지 않았음을 검증하는 데 쓴다 (CLAUDE.md 규칙 1)
+52db1429de6d0d4d6cbed885d42828c565d29c2c169b74590c8207164beda94d  1096  data/final/confirm/attention_daily.parquet
+6f5e1e7629c5f94f3b7d762e34d28764b92a19eed8062a15bb468e6ee93c7ee9  1096  data/final/confirm/attention_news_daily.parquet
+38d8db0d2f23e53278d275d0b87f295a3be769c3679c42ef03ef013ae2d5202b  7939  data/final/confirm/panel_firm.parquet
+88817e3065657c1c113c812f037eb162e8d6b767b4f13ab11d14f84ee3889609  1661347  data/final/confirm/panel_price.parquet
+4cfcb13b18a7b017beed429ce00c2830cd623a41af018381831bc89223a23b54  319278  data/final/confirm/panel_species_daily.parquet
+39f66c3d9a4bd83cc8f7e9653e05b10f04860a5932a35475b69256e79a97a81a  211172  data/final/confirm/panel_species_daily_pooled.parquet
+0f4a02f4939b1fea36a8495906f77f0cbefa3c30127ab97508de79c26eee8800  80047  data/final/confirm/panel_species_weekly_region.parquet
