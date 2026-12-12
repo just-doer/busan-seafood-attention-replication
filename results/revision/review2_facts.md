@@ -427,22 +427,41 @@ y_t = full_t × scale        (2023 이후)
   - A = 포트폴리오 일별 AR, B = 6월 1일부터의 누적 AR.
   - 세로선: 07-04, 08-22, 08-24.
 
-### 17. 공개 재현 저장소 반영 준비 (push 안 함)
+### 17. 공개 재현 저장소 반영 (2026-12-12 push 완료)
 
-대상: `busan-seafood-attention-replication` (로컬 `../busan-seafood-attention-replication`, origin `just-doer/busan-seafood-attention-replication`, HEAD efc1fc5).
+대상: `busan-seafood-attention-replication` (origin `just-doer/busan-seafood-attention-replication`, 브랜치 main).
+- 반영 전 HEAD: efc1fc5.
+- 반영 커밋: **f54f0d4** "Add post hoc revision analyses (src/09_revision, src/codex_revision, results/revision)". 사용자 승인 뒤 push했다.
+- 이 17번 문구를 고친 판본은 그 뒤 별도 커밋으로 반영했다.
 
-**작업 트리에 복사한 것** (커밋·push 안 함):
-- `src/09_revision/*.py` 13개
-- `src/codex_revision/*.py` 6개
-- `results/revision/` 전체: 이 문서 포함, `codex/` 하위 28개 포함
-- `README.md`의 Reproduction order 표에 두 줄 추가:
-  - 09 Revision 실행 순서. r2는 `data/raw/mof_press`가 필요하다. r5는 이 저장소의 git 이력을 읽으므로 원 분석 저장소와 결과가 다르다. r6은 09 Exploratory 산출물이 필요하다.
-  - Codex 재현 명령.
+**올린 파일 90개.**
+- `src/09_revision/*.py` 13개: `__init__`, `common`, r1–r9
+- `src/codex_revision/*.py` 6개: `__init__`, `__main__`, r1, r3, r4, r5
+- `results/revision/` 70개: 이 문서, `revision_summary.md`, `codex_check.md`, R1–R8 표, 그림, `codex/` 하위 28개
+- `README.md`
 
-**검사.**
-- 재현 저장소의 `loader_guard`: 위반 없음 (종료 코드 0).
-- 재현 저장소의 `secret_scan`: 이 폴더에는 `.env`가 없어 검사 키가 0개였다. 그래서 의미가 없다.
-- 대신 원 저장소 `.env`의 키 4개(DATA_GO_KR_KEY, NAVER_CLIENT_ID, NAVER_CLIENT_SECRET, OPENDART_KEY) 값으로 재현 저장소 작업 폴더 파일 203개와 git 객체 전체를 검사했다. **일치 없음.** (스크립트는 세션 임시 폴더의 일회용 검사 스크립트였고 저장소에 넣지 않았다.)
-- 올릴 파일에 로컬 경로(`C:\`), 사용자 이름, 이메일이 없음을 확인했다.
+**README 변경.**
+- Contents 표:
+  - `src/` 행에 `src/09_revision/`(R1–R9)와 `src/codex_revision/`(R1, R3, R4, R5 독립 재구현)을 적었다.
+  - `results/revision/` 행을 새로 넣었다.
+- Reproduction order 표에 두 행을 넣었다.
+  - 09 Revision (post hoc): r1부터 r9까지의 실행 순서.
+    - r2는 보도자료를 `data/raw/mof_press/`, `data/raw/korea_kr/`에 받거나 이미 있는 파일을 쓴다.
+    - r5는 실행하는 저장소의 git 이력을 읽으므로, 재현 저장소에서는 원 분석 저장소와 다른 결과를 낸다.
+    - r6은 09 Exploratory 산출물(`output/exploratory/`)이 필요하다.
+  - 09 Revision check: `python -m src.codex_revision`.
+- Data sources 절에 "정부 보도자료 인용, 출처 표시" 문장을 넣었다 (R2a, R2b가 대상).
+  - korea.kr 보도자료는 공공누리 제1유형(출처표시)이다.
+  - mof.go.kr 보도자료 페이지에는 공공누리 유형 표시가 없고, 그 사이트의 저작권 정책을 따른다.
 
-올릴 파일 목록은 사용자에게 따로 보고했다. push는 승인 뒤에 한다.
+**push 전 검사.**
+- 원자료·확인 표본 파일: 90개 가운데 `data/` 아래 파일, parquet·엑셀·HWP·PDF 파일이 없다. 표는 집계 결과(계수, 월 평균, 포트폴리오 AR 등)뿐이다.
+- 개인정보: 이메일 주소, 사용자 이름, 로컬 경로가 없다.
+- 보도자료 인용 출처: `R2b_stockpile_lines.csv` 46행 모두 `url` 열에 출처 URL이 있다 (결측 0).
+  - 인용 문서 25건: korea.kr 20건, mof.go.kr 5건.
+  - korea.kr 20건은 저장된 원 페이지에서 모두 "공공누리 제1유형(출처표시)"를 확인했다.
+- 재현 저장소 `loader_guard`: 위반 없음 (종료 코드 0).
+- 키 검사:
+  - 재현 저장소에는 `.env`가 없어, 그 폴더의 `secret_scan`은 검사 키가 0개라 의미가 없다.
+  - 대신 원 저장소 `.env`의 키 4개(DATA_GO_KR_KEY, NAVER_CLIENT_ID, NAVER_CLIENT_SECRET, OPENDART_KEY) 값으로 재현 저장소 작업 폴더 파일 전체(204개)와 git 객체 전체를 검사했다. **일치 없음.**
+  - 검사 스크립트는 세션 임시 폴더의 일회용 스크립트였고 저장소에 넣지 않았다.
