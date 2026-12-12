@@ -1,0 +1,3 @@
+﻿analysis_status,sample,n_trades,n_series,sales_dtype,sales_unit,kg_unit,price_unit,max_error_krw,max_relative_error
+Post hoc exploratory analysis,discovery,163676,116,int64,KRW,kg,KRW/kg,4.76837158203125e-07,2.1388126487055316e-16
+Post hoc exploratory analysis,confirm,120853,116,int64,KRW,kg,KRW/kg,4.76837158203125e-07,2.1629238701196708e-16

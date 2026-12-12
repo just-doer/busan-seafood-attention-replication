@@ -1,6 +1,6 @@
 # Busan Seafood Risk Attention Study — Research Design
 
-2026-12-09 기준. 원본: claude.ai 연구 설계 문서. 내용이 다르면 원본 문서가 우선한다.
+2026-12-09 기준 연구 설계 문서 (초기 계획본).
 
 ## 1. 타겟 저널
 - 1순위: De Gruyter *Economics: The Open-Access, Open-Assessment Journal* (SSCI, IF 1.2). 형식 요건 통과 시 discussion paper로 최소 8주 공개 평가. 경제학 리뷰어는 인과 식별을 강하게 요구하므로 확인 단계에 사건연구와 DML을 넣는다.
@@ -78,13 +78,8 @@
 7. `07_robust`: 위약 날짜, 위약 어종(수입·냉동), 대체 관심 지표, 부산 vs 전국, 2020 코로나 제외.
 8. `08_export`: 표 CSV+LaTeX, 그림 PNG+PDF, `logs/results_log.md`.
 
-## 6. 역할 분담
-| 담당 | 맡는 일 | 산출물 |
-|---|---|---|
-| Claude Code | 01–05단계 | 패널 데이터, 데이터 사전, `hypotheses_H4plus.md` |
-| Codex | 02 병합 코드 리뷰, 06단계 독립 재현 | 재현 대조표 (계수 소수점 셋째 자리 일치) |
-| Claude (chat) | 원고 집필, 리뷰어 대응 | 영문 원고, 커버레터 |
-| 연구자 | API 키, 빅카인즈 다운로드, 이론 포지셔닝 결정, 최종 승인·투고 | 투고 |
+## 6. 작업 방식 및 AI 도구 사용 (실제 수행 기준)
+- 초기 설계 메모(OSF 등록 첨부본)에는 AI 도구에 더 넓은 역할을 배정한 계획표가 포함돼 있었으나, 실제 연구 수행에서는 저자가 연구 설계·검증 및 한국어 원고 초안 작성을 직접 수행했고, AI 도구(Claude, Claude Code, Codex)는 분석 코드 작성 보조, 한국어 초안의 영문 번역 및 영어 윤문에만 사용했다 (Online Appendix A.3 참조).
 
 ## 7. 리스크와 대응
 | 리스크 | 대응 |

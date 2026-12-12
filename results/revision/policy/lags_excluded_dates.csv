@@ -1,0 +1,15 @@
+﻿analysis_status,date,n_obs,lags_in_window,lag_0,lag_1,lag_2,lag_3,lag_4,lag_5,lag_6,lag_7
+사후(post hoc) 탐색 분석,2023-07-12,112,7,False,True,True,True,True,True,True,True
+사후(post hoc) 탐색 분석,2023-07-13,113,6,False,False,True,True,True,True,True,True
+사후(post hoc) 탐색 분석,2023-07-14,110,5,False,False,False,True,True,True,True,True
+사후(post hoc) 탐색 분석,2023-07-15,105,4,False,False,False,False,True,True,True,True
+사후(post hoc) 탐색 분석,2023-07-16,92,3,False,False,False,False,False,True,True,True
+사후(post hoc) 탐색 분석,2023-07-17,111,2,False,False,False,False,False,False,True,True
+사후(post hoc) 탐색 분석,2023-07-18,113,1,False,False,False,False,False,False,False,True
+사후(post hoc) 탐색 분석,2023-09-01,113,7,False,True,True,True,True,True,True,True
+사후(post hoc) 탐색 분석,2023-09-02,114,6,False,False,True,True,True,True,True,True
+사후(post hoc) 탐색 분석,2023-09-03,105,5,False,False,False,True,True,True,True,True
+사후(post hoc) 탐색 분석,2023-09-04,113,4,False,False,False,False,True,True,True,True
+사후(post hoc) 탐색 분석,2023-09-05,115,3,False,False,False,False,False,True,True,True
+사후(post hoc) 탐색 분석,2023-09-06,115,2,False,False,False,False,False,False,True,True
+사후(post hoc) 탐색 분석,2023-09-07,115,1,False,False,False,False,False,False,False,True

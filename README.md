@@ -1,6 +1,6 @@
 # Replication package
 
-**Does Risk Attention Reach the Market? Preregistered Evidence from the Korean Seafood Value Chain**
+**Risk Attention, Auction Prices and Gross Receipts in Korean Seafood Markets**
 
 This folder holds the code, inputs, design documents, logs and paper tables/figures for the study. It does not contain data files or API keys. All data come from public sources (Table 2 of the paper) and are downloaded again by the code or, where noted, by hand.
 
@@ -10,13 +10,13 @@ Project notes in `docs/` and `logs/` are written in Korean. Paper outputs in `ou
 
 | Path | Content |
 |---|---|
-| `src/` | All analysis code, one folder per stage (`00_audit` … `09_exploratory`), plus the post hoc revision analyses `src/09_revision/` (R1–R9) and their independent re-implementation `src/codex_revision/` (R1, R3, R4, R5). Every step runs as `python -m src.<stage>.<module>` from this folder. |
+| `src/` | All analysis code, one folder per stage (`00_audit` … `09_exploratory`), plus the post hoc revision analyses `src/09_revision/` (R1–R9) and `src/codex_revision/` (independent checks, lag exclusions `policy_lags.py`, gross-receipts decomposition `policy_accounting.py`, `policy_totals.py`, `policy_receipts.py`, and submission checks `policy_submission_checks.py`). Every step runs as `python -m src.<stage>.<module>` from this folder. |
 | `src/loader.py` | Shared data loader. `load()` reads only `data/final/discovery/`. `load_confirm()` reads the confirmation files only after checking their SHA-256 against `logs/confirm_hash.txt`. |
 | `config.yaml` | Periods, split date (2023-01-01), seed, file paths, model settings. |
 | `inputs/` | Hand-checked input tables: event dates, product-to-exposure map (FY2021), government briefing list (trust signals). See `inputs/README.md`. |
 | `docs/` | `research_design.md` (design, H1–H3), `hypotheses_H4plus.md` (preregistered H4–H6), `data_dictionary.md`. |
 | `logs/` | `confirm_hash.txt` (confirmation-file hashes), `deviations.md` (clarifications before opening the confirmation sample; departures), `results_log.md`, `data_audit.md`, `open_issues.md` (decisions), `h4_candidates.md` (discovery patterns P1–P7), Codex review records, `api_calls.jsonl` (API call log, keys redacted). |
-| `results/revision/` | Post hoc (not preregistered) revision analyses: tables R1a–R8d, Figures 2–3 (1200 dpi TIFF), `revision_summary.md`, `review2_facts.md`, `codex_check.md`, and the independent check in `codex/`. Confirmatory verdicts H1–H6 are unchanged. |
+| `results/revision/` | Post hoc (not preregistered) revision analyses: tables R1a–R8d, Figures 2–3 (1200 dpi TIFF), `revision_summary.md`, `review2_facts.md`, `codex_check.md`, independent checks in `codex/`, and policy/submission outputs in `policy/` (including `table_b6_species_mix.csv` and `h4_additional_sensitivity.csv`). Confirmatory verdicts H1–H6 are unchanged. |
 | `output/paper/` | Paper tables T1–T5 (CSV, LaTeX), figures F1–F3 (PNG, PDF), `captions.md`. |
 | `LICENSE` | MIT License for the code. |
 | `data/` | Empty folders (`raw`, `interim`, `final`). The code fills them. |
