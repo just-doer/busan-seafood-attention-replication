@@ -1,0 +1,51 @@
+{
+  "date_kst": "2026-12-12",
+  "head": "4b2acfb12b495cf600993776d488be30925e3b67",
+  "analysis_specification": "results/revision/revision_summary.md",
+  "data_access": "src.loader.load and src.loader.load_confirm",
+  "confirmation_hashes_before": {
+    "data/final/confirm/attention_daily.parquet": true,
+    "data/final/confirm/attention_news_daily.parquet": true,
+    "data/final/confirm/panel_firm.parquet": true,
+    "data/final/confirm/panel_price.parquet": true,
+    "data/final/confirm/panel_species_daily.parquet": true,
+    "data/final/confirm/panel_species_daily_pooled.parquet": true,
+    "data/final/confirm/panel_species_weekly_region.parquet": true
+  },
+  "confirmation_hashes_after": {
+    "data/final/confirm/attention_daily.parquet": true,
+    "data/final/confirm/attention_news_daily.parquet": true,
+    "data/final/confirm/panel_firm.parquet": true,
+    "data/final/confirm/panel_price.parquet": true,
+    "data/final/confirm/panel_species_daily.parquet": true,
+    "data/final/confirm/panel_species_daily_pooled.parquet": true,
+    "data/final/confirm/panel_species_weekly_region.parquet": true
+  },
+  "reference_sha256": {
+    "results/revision/revision_summary.md": "b37b9141c9a8ee8072e45d96e477e836c5d4e84076105ab58ea44ae159fd092d",
+    "results/revision/R1a_attention_dispersion.csv": "510d8c6e535ac96d0edad5dab9c32bfad2986067bbde08e7f266cb2321af14a7",
+    "results/revision/R1b_H4_units.csv": "f07608a0750ebe83b88ae752380a11a3b0266692c479bf641979d1fe4f39e77d",
+    "results/revision/R1c_H4_winsor.csv": "52839d9a6bfe73dc3b253a96baa941609f4b400187035fcdc5d27225d03b12a2",
+    "results/revision/R3a_monthly_gap.csv": "118071f4f90e07a7ef07fae326f3a7e3b5feff249d837a6b87e41d034aeb113a",
+    "results/revision/R3b_gap_periods.csv": "0cf0db67bbff55de2825602bcf5d4066d0e450c571be668225f7dc0d9641ad3c",
+    "results/revision/R3c_placebo_years.csv": "ca52384f5c65f20970d02d86262af4d8bf2bd4abb8379e46bc77060a8f56c683",
+    "results/revision/R3d_placebo_compare.csv": "428b876b605d26eff66c685ab880a6000f9e42cd4bd3eeea9f4439684bde3bd9",
+    "results/revision/R4a_event_CAR.csv": "aa75e9acea1413a485e2205085863775d88aad548094376f80a86abad0f6ec90",
+    "results/revision/R4b_est_window_overlap.csv": "297ca2d53be769408adec8ed78f4fcbf0d449e892d075ad7469761e3b707da25",
+    "results/revision/R4c_daily_AR_jun_sep2023.csv": "d5682c5f3a7445e3c348c8aeaf49613a4a33814d29c5e568ed374b4644000abf",
+    "results/revision/R4d_daily_AR_aug22_25.csv": "21e9288807cf3021290b8a0262e17c7a7424e13ebe4d0f4893e4e9fe3bc28022",
+    "results/revision/R4e_placebo_CAR_dist.csv": "ee1f66f5c09c494899a261c9ec22e6fb7cf518ce04eed5707745cbe0c803be3f",
+    "results/revision/R4f_placebo_pvalue.csv": "5ab70786ee6394b1f66d33632f521aff7a64bb48f563c529cca291d8f042bdc9",
+    "results/revision/R5a_commit_times.csv": "08ec3914bf5ede770cbc1173ca7f4d9a6cead5b8dd4aebd64a5db1c6783e177e",
+    "results/revision/R5b_diff_stat.csv": "2dd35c6011e7a6e3622d01e31dde23e72d29036c61ff8d5bf2fb10e0365e2b59",
+    "results/revision/R5d_access_evidence.csv": "be4f5727dcb054c699dd2581da13398b1c00d5632c3f66c3c2fd9b187463101c",
+    "results/revision/R5c_hypothesis_diff.txt": "f98788a0e1fc3de45a2637d70d997c1e94e7d9f0024b8d16c9856b84c23e61ad"
+  },
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "linearmodels": "7.1"
+  },
+  "python": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]"
+}

@@ -1,0 +1,28 @@
+# 17dff1c → b43ddd5, docs/hypotheses_H4plus.md
+diff --git a/docs/hypotheses_H4plus.md b/docs/hypotheses_H4plus.md
+index ebba117..c18d8e2 100644
+--- a/docs/hypotheses_H4plus.md
++++ b/docs/hypotheses_H4plus.md
+@@ -7,3 +7,7 @@ H6 (P6 기반, 탐색적): 누적 뉴스 관심(7일)에 따른 비정상수익
+ 
+ 발견 단계에서 유지되지 않은 P2, P3, P4, P5, P7은 가설로 삼지 않고, 논문에 비재현 패턴으로 보고한다.
+ 모든 모형 설정(시차, 통제변수, 표준오차 군집)은 발견 단계와 같게 고정한다.
++
++## 등록 기록
++- 사전등록 커밋: `17dff1c14e84eb4b940f3fefa75d2a319028d86e` (2026-12-10 21:38:35 +0900). 위 가설 본문은 이 커밋의 내용이며, 이 절은 그 뒤에 덧붙였다.
++- OSF 사전등록: https://osf.io/6cg8k (엠바고, 승인 대기 중). 등록 시각 2026-12-10 23:06 KST.
+
+
+# 17dff1c → HEAD, docs/hypotheses_H4plus.md (참고)
+diff --git a/docs/hypotheses_H4plus.md b/docs/hypotheses_H4plus.md
+index ebba117..c18d8e2 100644
+--- a/docs/hypotheses_H4plus.md
++++ b/docs/hypotheses_H4plus.md
+@@ -7,3 +7,7 @@ H6 (P6 기반, 탐색적): 누적 뉴스 관심(7일)에 따른 비정상수익
+ 
+ 발견 단계에서 유지되지 않은 P2, P3, P4, P5, P7은 가설로 삼지 않고, 논문에 비재현 패턴으로 보고한다.
+ 모든 모형 설정(시차, 통제변수, 표준오차 군집)은 발견 단계와 같게 고정한다.
++
++## 등록 기록
++- 사전등록 커밋: `17dff1c14e84eb4b940f3fefa75d2a319028d86e` (2026-12-10 21:38:35 +0900). 위 가설 본문은 이 커밋의 내용이며, 이 절은 그 뒤에 덧붙였다.
++- OSF 사전등록: https://osf.io/6cg8k (엠바고, 승인 대기 중). 등록 시각 2026-12-10 23:06 KST.

@@ -1,0 +1,2 @@
+﻿analysis_status,target_event,window,actual_CAR,actual_SE,actual_t,actual_p,n_candidates,n_excluded,n_placebo,mean_CAR,sd_CAR,q025_CAR,q975_CAR,min_CAR,max_CAR,n_abs_CAR_ge_actual,p_empirical_CAR,n_abs_t_ge_actual,p_empirical_t,n_estimation_overlap_apr2021
+사후(post hoc) 탐색 분석,2023-08-22,"[-1,1]",0.05799283781684964,0.01720522328457646,3.3706530195883624,0.000885618612834479,371,0,371,-0.001000432062421187,0.022814651489736656,-0.038827407824227465,0.05663482552258184,-0.0706846098157677,0.09100750620544983,13,0.03763440860215054,7,0.021505376344086023,201

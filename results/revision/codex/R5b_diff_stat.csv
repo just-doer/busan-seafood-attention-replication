@@ -1,0 +1,17 @@
+﻿analysis_status,verified_head,file,added,deleted
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,config.yaml,31,0
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,docs/hypotheses_H4plus.md,4,0
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,inputs/trust_signals.csv,324,0
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,logs/api_calls.jsonl,702,0
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,logs/deviations.md,159,0
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,logs/open_issues.md,1,0
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,logs/results_log.md,7,0
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,requirements.txt,1,0
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,src/00_audit/loader_guard.py,12,10
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,src/06_confirm/__init__.py,0,0
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,src/06_confirm/common.py,226,0
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,src/06_confirm/firm.py,214,0
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,src/06_confirm/price.py,186,0
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,src/06_confirm/trust_signals.py,443,0
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,src/06_confirm/verdicts.py,105,0
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,src/loader.py,37,0

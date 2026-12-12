@@ -1,0 +1,45 @@
+{
+  "hashes_before": {
+    "data/final/confirm/attention_daily.parquet": true,
+    "data/final/confirm/attention_news_daily.parquet": true,
+    "data/final/confirm/panel_firm.parquet": true,
+    "data/final/confirm/panel_price.parquet": true,
+    "data/final/confirm/panel_species_daily.parquet": true,
+    "data/final/confirm/panel_species_daily_pooled.parquet": true,
+    "data/final/confirm/panel_species_weekly_region.parquet": true
+  },
+  "hashes_after": {
+    "data/final/confirm/attention_daily.parquet": true,
+    "data/final/confirm/attention_news_daily.parquet": true,
+    "data/final/confirm/panel_firm.parquet": true,
+    "data/final/confirm/panel_price.parquet": true,
+    "data/final/confirm/panel_species_daily.parquet": true,
+    "data/final/confirm/panel_species_daily_pooled.parquet": true,
+    "data/final/confirm/panel_species_weekly_region.parquet": true
+  },
+  "winsor_cutoffs": {
+    "no winsorizing (main)": {},
+    "winsorized 1/99 (confirm-period quantiles)": {
+      "abn_search": [
+        -21.207802978359155,
+        56.62455509596039
+      ],
+      "abn_news": [
+        -39.32633900664059,
+        100.92930244277264
+      ]
+    },
+    "winsorized 5/95 (confirm-period quantiles)": {
+      "abn_search": [
+        -2.7633240657241185,
+        11.783055668392489
+      ],
+      "abn_news": [
+        -13.076373699463051,
+        29.479894613469643
+      ]
+    }
+  },
+  "compared_cells": 162,
+  "max_abs_difference": 2.842170943040401e-14
+}

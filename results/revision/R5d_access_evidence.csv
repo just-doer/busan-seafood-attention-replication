@@ -1,0 +1,10 @@
+﻿analysis_status,item,time,source,note
+사후(post hoc) 탐색 분석: 사전등록 판정 H1–H6 불변,confirm_hash.txt 기록 커밋,2026-12-10 20:42:37 +0900,git log -- logs/confirm_hash.txt,이후 이 파일을 바꾼 커밋 수: 0
+사후(post hoc) 탐색 분석: 사전등록 판정 H1–H6 불변,load_confirm() 처음 들어간 커밋,b43ddd5 2026-12-10 23:47:25 +0900,git log -S 'def load_confirm' -- src/loader.py,그 전에는 load()가 확인 경로를 거부하므로 공용 로더로 확인 표본을 읽을 길이 없다
+사후(post hoc) 탐색 분석: 사전등록 판정 H1–H6 불변,logs/confirm_hash.txt 파일 생성,2026-12-10 20:40:57 +0900,파일 시스템 생성 시각,수정 2026-12-10 20:40:57 +0900
+사후(post hoc) 탐색 분석: 사전등록 판정 H1–H6 불변,logs/run/split.txt 파일 생성,2026-12-10 20:40:46 +0900,파일 시스템 생성 시각,수정 2026-12-10 20:40:57 +0900; logs/run/은 git 추적 안 함
+사후(post hoc) 탐색 분석: 사전등록 판정 H1–H6 불변,logs/run/confirm_firm.txt 파일 생성,2026-12-10 23:47:32 +0900,파일 시스템 생성 시각,수정 2026-12-10 23:48:07 +0900; logs/run/은 git 추적 안 함
+사후(post hoc) 탐색 분석: 사전등록 판정 H1–H6 불변,logs/run/confirm_price.txt 파일 생성,2026-12-10 23:47:33 +0900,파일 시스템 생성 시각,수정 2026-12-10 23:48:13 +0900; logs/run/은 git 추적 안 함
+사후(post hoc) 탐색 분석: 사전등록 판정 H1–H6 불변,logs/run/confirm_verdicts.txt 파일 생성,2026-12-10 23:48:37 +0900,파일 시스템 생성 시각,수정 2026-12-10 23:48:40 +0900; logs/run/은 git 추적 안 함
+사후(post hoc) 탐색 분석: 사전등록 판정 H1–H6 불변,확인 표본 첫 가격 모형 적합 (PanelOLS 출력 Date·Time),2026-12-10 23:47:40,logs/run/confirm_price.txt,"PanelOLS 출력의 Date 필드(Thu, Dec 10 2026)와 Time 필드에서 읽음"
+사후(post hoc) 탐색 분석: 사전등록 판정 H1–H6 불변,해시 검증 시각을 따로 남긴 로그,확인 불가,—,load_confirm은 읽기 직전마다 해시를 검사하지만 시각을 기록하지 않는다. 첫 실행 로그 생성 시각이 가장 가까운 근거

@@ -1,0 +1,85 @@
+﻿analysis_status,verified_head,section,item,reported,independent,matches,evidence,scope
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,427b4a9 full_hash,427b4a9dc5488acaa3e43944c80ce58580291ea1,427b4a9dc5488acaa3e43944c80ce58580291ea1,True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,427b4a9 author_time,2026-12-10 20:42:37 +0900,2026-12-10 20:42:37 +0900,True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,427b4a9 commit_time,2026-12-10 20:42:37 +0900,2026-12-10 20:42:37 +0900,True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,427b4a9 parent,0401510,0401510,True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,427b4a9 subject,"[04] 비정상 관심 AR(7), 사건 날짜, 표본 분할·확인 표본 해시·공용 로더","[04] 비정상 관심 AR(7), 사건 날짜, 표본 분할·확인 표본 해시·공용 로더",True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,17dff1c full_hash,17dff1c14e84eb4b940f3fefa75d2a319028d86e,17dff1c14e84eb4b940f3fefa75d2a319028d86e,True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,17dff1c author_time,2026-12-10 21:38:35 +0900,2026-12-10 21:38:35 +0900,True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,17dff1c commit_time,2026-12-10 21:38:35 +0900,2026-12-10 21:38:35 +0900,True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,17dff1c parent,33bd397,33bd397,True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,17dff1c subject,"[05] 사전등록 가설 H4–H6 확정 (docs/hypotheses_H4plus.md, 확인 표본 열기 전)","[05] 사전등록 가설 H4–H6 확정 (docs/hypotheses_H4plus.md, 확인 표본 열기 전)",True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,40fb369 full_hash,40fb36951740ba47085fcc0b03ad0bf970cd0681,40fb36951740ba47085fcc0b03ad0bf970cd0681,True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,40fb369 author_time,2026-12-10 23:08:38 +0900,2026-12-10 23:08:38 +0900,True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,40fb369 commit_time,2026-12-10 23:08:38 +0900,2026-12-10 23:08:38 +0900,True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,40fb369 parent,17dff1c,17dff1c,True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,40fb369 subject,[05] OSF 사전등록 링크와 사전등록 커밋 해시 기록,[05] OSF 사전등록 링크와 사전등록 커밋 해시 기록,True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,b43ddd5 full_hash,b43ddd5ebc6e706d200cf879adf56df638702f3b,b43ddd5ebc6e706d200cf879adf56df638702f3b,True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,b43ddd5 author_time,2026-12-10 23:47:25 +0900,2026-12-10 23:47:25 +0900,True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,b43ddd5 commit_time,2026-12-10 23:47:25 +0900,2026-12-10 23:47:25 +0900,True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,b43ddd5 parent,40fb369,40fb369,True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,b43ddd5 subject,[06] 신뢰 신호 목록(trust_signals.csv)과 사전등록 보완(deviations.md) — 확인 표본 열기 전,[06] 신뢰 신호 목록(trust_signals.csv)과 사전등록 보완(deviations.md) — 확인 표본 열기 전,True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,cf7b079 full_hash,cf7b079e68ef198dffd9c6e6007ee307cdbef341,cf7b079e68ef198dffd9c6e6007ee307cdbef341,True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,cf7b079 author_time,2026-12-10 23:49:59 +0900,2026-12-10 23:49:59 +0900,True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,cf7b079 commit_time,2026-12-10 23:49:59 +0900,2026-12-10 23:49:59 +0900,True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,cf7b079 parent,b43ddd5,b43ddd5,True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5a,cf7b079 subject,[06] 확인 단계 H1–H6 검정 결과 (확인 표본 2023–2025),[06] 확인 단계 H1–H6 검정 결과 (확인 표본 2023–2025),True,git show -s,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,changed_file_count,16,16,True,git diff --numstat 17dff1c b43ddd5,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,insertions,2452,2452,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,deletions,10,10,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,same_file_set,True,True,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,config.yaml added,31,31,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,config.yaml deleted,0,0,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,docs/hypotheses_H4plus.md added,4,4,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,docs/hypotheses_H4plus.md deleted,0,0,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,inputs/trust_signals.csv added,324,324,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,inputs/trust_signals.csv deleted,0,0,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,logs/api_calls.jsonl added,702,702,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,logs/api_calls.jsonl deleted,0,0,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,logs/deviations.md added,159,159,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,logs/deviations.md deleted,0,0,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,logs/open_issues.md added,1,1,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,logs/open_issues.md deleted,0,0,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,logs/results_log.md added,7,7,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,logs/results_log.md deleted,0,0,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,requirements.txt added,1,1,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,requirements.txt deleted,0,0,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,src/00_audit/loader_guard.py added,12,12,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,src/00_audit/loader_guard.py deleted,10,10,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,src/06_confirm/__init__.py added,0,0,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,src/06_confirm/__init__.py deleted,0,0,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,src/06_confirm/common.py added,226,226,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,src/06_confirm/common.py deleted,0,0,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,src/06_confirm/firm.py added,214,214,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,src/06_confirm/firm.py deleted,0,0,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,src/06_confirm/price.py added,186,186,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,src/06_confirm/price.py deleted,0,0,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,src/06_confirm/trust_signals.py added,443,443,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,src/06_confirm/trust_signals.py deleted,0,0,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,src/06_confirm/verdicts.py added,105,105,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,src/06_confirm/verdicts.py deleted,0,0,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,src/loader.py added,37,37,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5b,src/loader.py deleted,0,0,True,git diff --numstat,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5c,b43ddd5 original_body_unchanged,True,True,True,허용된 가설 문서 본문 비교,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5c,b43ddd5 added_lines,4,4,True,git diff --numstat -- hypotheses_H4plus.md,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5c,b43ddd5 deleted_lines,0,0,True,git diff --numstat -- hypotheses_H4plus.md,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5c,4b2acfb12b495cf600993776d488be30925e3b67 original_body_unchanged,True,True,True,허용된 가설 문서 본문 비교,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5c,4b2acfb12b495cf600993776d488be30925e3b67 added_lines,4,4,True,git diff --numstat -- hypotheses_H4plus.md,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5c,4b2acfb12b495cf600993776d488be30925e3b67 deleted_lines,0,0,True,git diff --numstat -- hypotheses_H4plus.md,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5c,b43ddd5_to_HEAD_document_equal,True,True,True,가설 문서 전체 문자열,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5c,b43ddd5 stored_diff_text_matches,True,True,True,R5c_hypothesis_diff.txt와 허용된 문서 diff 대조,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5c,4b2acfb12b495cf600993776d488be30925e3b67 stored_diff_text_matches,True,True,True,R5c_hypothesis_diff.txt와 허용된 문서 diff 대조,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5d,hash_manifest_first_commit,427b4a9dc5488acaa3e43944c80ce58580291ea1,427b4a9dc5488acaa3e43944c80ce58580291ea1,True,git log -- logs/confirm_hash.txt,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5d,hash_manifest_later_commit_count,0,0,True,현재 HEAD에서 도달하는 파일 이력,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5d,load_confirm_first_introduction,b43ddd5ebc6e706d200cf879adf56df638702f3b,b43ddd5ebc6e706d200cf879adf56df638702f3b,True,git log -S; 코드 본문 미조회,Git 직접 대조
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5d_aux,logs/confirm_hash.txt created,2026-12-10 20:40:57 +0900,2026-12-10 20:40:57 +0900,True,현재 파일 시스템 생성 시각,비추적 로컬 기록
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5d_aux,logs/run/split.txt created,2026-12-10 20:40:46 +0900,2026-12-10 20:40:46 +0900,True,현재 파일 시스템 생성 시각,비추적 로컬 기록
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5d_aux,logs/run/confirm_firm.txt created,2026-12-10 23:47:32 +0900,2026-12-10 23:47:32 +0900,True,현재 파일 시스템 생성 시각,비추적 로컬 기록
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5d_aux,logs/run/confirm_price.txt created,2026-12-10 23:47:33 +0900,2026-12-10 23:47:33 +0900,True,현재 파일 시스템 생성 시각,비추적 로컬 기록
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5d_aux,logs/run/confirm_verdicts.txt created,2026-12-10 23:48:37 +0900,2026-12-10 23:48:37 +0900,True,현재 파일 시스템 생성 시각,비추적 로컬 기록
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5d_aux,first_reported_price_fit_time,2026-12-10 23:47:40,2026-12-10 23:47:40,True,confirm_price.txt Date 및 Time 필드,비추적 로컬 기록
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5d_aux,tracked_run_log_count,0,0,True,git ls-files -- logs/run/,추적 여부
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5_summary,40fb369 파일 변경 없음,0,2,False,40fb369 단독 diff --numstat,요약문 추가 설명
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5d_aux,가격 로그에 날짜 출력 없음,False,True,False,confirm_price.txt Date 필드,보조 CSV 설명
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5_summary_aux,실행 로그 모두 커밋 7–8초 뒤 생성,True,False,False,"{'confirm_firm.txt': 7.00736, 'confirm_price.txt': 8.326147, 'confirm_verdicts.txt': 72.237344}",보조 요약문
+독립 기록 검증; 분석 데이터와 분석 소스 미조회,4b2acfb12b495cf600993776d488be30925e3b67,R5_context,confirmation_code_and_outputs_unchanged,,,True,git diff --name-status cf7b079 HEAD,메타데이터만 확인

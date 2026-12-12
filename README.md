@@ -10,12 +10,13 @@ Project notes in `docs/` and `logs/` are written in Korean. Paper outputs in `ou
 
 | Path | Content |
 |---|---|
-| `src/` | All analysis code, one folder per stage (`00_audit` … `09_exploratory`). Every step runs as `python -m src.<stage>.<module>` from this folder. |
+| `src/` | All analysis code, one folder per stage (`00_audit` … `09_exploratory`), plus the post hoc revision analyses `src/09_revision/` (R1–R9) and their independent re-implementation `src/codex_revision/` (R1, R3, R4, R5). Every step runs as `python -m src.<stage>.<module>` from this folder. |
 | `src/loader.py` | Shared data loader. `load()` reads only `data/final/discovery/`. `load_confirm()` reads the confirmation files only after checking their SHA-256 against `logs/confirm_hash.txt`. |
 | `config.yaml` | Periods, split date (2023-01-01), seed, file paths, model settings. |
 | `inputs/` | Hand-checked input tables: event dates, product-to-exposure map (FY2021), government briefing list (trust signals). See `inputs/README.md`. |
 | `docs/` | `research_design.md` (design, H1–H3), `hypotheses_H4plus.md` (preregistered H4–H6), `data_dictionary.md`. |
 | `logs/` | `confirm_hash.txt` (confirmation-file hashes), `deviations.md` (clarifications before opening the confirmation sample; departures), `results_log.md`, `data_audit.md`, `open_issues.md` (decisions), `h4_candidates.md` (discovery patterns P1–P7), Codex review records, `api_calls.jsonl` (API call log, keys redacted). |
+| `results/revision/` | Post hoc (not preregistered) revision analyses: tables R1a–R8d, Figures 2–3 (1200 dpi TIFF), `revision_summary.md`, `review2_facts.md`, `codex_check.md`, and the independent check in `codex/`. Confirmatory verdicts H1–H6 are unchanged. |
 | `output/paper/` | Paper tables T1–T5 (CSV, LaTeX), figures F1–F3 (PNG, PDF), `captions.md`. |
 | `LICENSE` | MIT License for the code. |
 | `data/` | Empty folders (`raw`, `interim`, `final`). The code fills them. |
@@ -72,6 +73,8 @@ Run from this folder. Stages 01–04 build the data; 05 is the discovery stage; 
 | 07 Robustness | `python -m src.07_robust.price` → `firm` → `summary` | `output/robust/` |
 | 08 Paper | `python -m src.08_export.paper` | `output/paper/` |
 | 09 Exploratory | `python -m src.09_exploratory.volume` → `power`; `python -m src.01_collect.kamis_retail` → `python -m src.09_exploratory.retail` | `output/exploratory/` (not preregistered) |
+| 09 Revision (post hoc) | `python -m src.09_revision.r1_effect_units` → `r2_gov_stockpile` → `r3_level_gap` → `r3_placebo` → `r4_event_study` → `r4_placebo` → `r5_records` → `r6_facts` → `r7_h4_lags_firmfe_weights` → `r8_r3_rolling_control` → `r9_figures` | `results/revision/` (post hoc, not preregistered; confirmatory verdicts H1–H6 unchanged). `r2` downloads the press releases into `data/raw/mof_press/` and `data/raw/korea_kr/` (or reuses files already there); `r5` reads the git history of the original analysis repository, so in this copy it reports this repository's history instead; `r6` needs `output/exploratory/` from step 09 Exploratory |
+| 09 Revision check | `python -m src.codex_revision` | Independent re-implementation of R1, R3, R4, R5 → `results/revision/codex/` |
 
 Note on step 04. `logs/confirm_hash.txt` is included, so `split` treats the confirmation files as already fixed: it does not rewrite them and stops if they are missing or differ. On a fresh copy, run `python -m src.04_split.split --rehash` to write the confirmation files and record their hashes, then compare the new `logs/confirm_hash.txt` with the table above (keep a copy first). `load_confirm()` checks the hashes in that file before every read.
 
@@ -84,6 +87,8 @@ The random seed is `seed` in `config.yaml`. Shuffles, permutations and model fit
 ## Data sources
 
 Ministry of Oceans and Fisheries daily consignment sales (data.go.kr 15102791, 15102794); Korea Exchange prices via pykrx and FinanceDataReader; OpenDART; BigKinds (Korea Press Foundation); Naver DataLab; Ministry of Oceans and Fisheries and Korea Policy Briefing (briefings); KAMIS retail prices (data.go.kr 15156065, exploratory only). Use is subject to each provider's terms.
+
+`results/revision/R2a_stockpile_candidates.csv`, `R2b_stockpile_lines.csv`: 정부 보도자료 인용, 출처 표시 (quoted government press releases; each row gives its source URL in `url`). The Korea Policy Briefing (korea.kr) releases cited there carry KOGL Type 1 (공공누리 제1유형, attribution required); the Ministry of Oceans and Fisheries (mof.go.kr) release pages show no KOGL type and are covered by that site's copyright policy.
 
 ## License
 

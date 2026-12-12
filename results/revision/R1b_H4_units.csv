@@ -1,0 +1,7 @@
+﻿analysis_status,attention,unit,multiplier_vs_discovery_sd,sum_beta,ci90_lo,ci90_hi,ci90_within_0.005,n_obs
+사후(post hoc) 탐색 분석: 사전등록 판정 H1–H6 불변,abn_search,(a) discovery 1 SD (reported),1.0,0.0002598911439801084,-0.0011792835855082445,0.0016990658734684612,True,117218
+사후(post hoc) 탐색 분석: 사전등록 판정 H1–H6 불변,abn_search,(b) confirm outside-window 1 SD,3.1493485046405576,0.0008184877856630781,-0.0037139749965675447,0.005350950567893701,False,117218
+사후(post hoc) 탐색 분석: 사전등록 판정 H1–H6 불변,abn_search,(c) confirm outside-window IQR,0.47394152158396147,0.00012317320422412898,-0.0005589114568947671,0.0008052578653430251,True,117218
+사후(post hoc) 탐색 분석: 사전등록 판정 H1–H6 불변,abn_news,(a) discovery 1 SD (reported),1.0,-3.2586357894078986e-06,-0.00427811642993833,0.004271599158359514,True,117218
+사후(post hoc) 탐색 분석: 사전등록 판정 H1–H6 불변,abn_news,(b) confirm outside-window 1 SD,1.7535140217575198,-5.714063548527635e-06,-0.007501737146608084,0.007490309019511028,False,117218
+사후(post hoc) 탐색 분석: 사전등록 판정 H1–H6 불변,abn_news,(c) confirm outside-window IQR,0.654512986662033,-2.1328194429691553e-06,-0.00280008276184685,0.0027958171229609118,True,117218

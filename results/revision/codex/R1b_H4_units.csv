@@ -1,0 +1,7 @@
+﻿analysis_status,attention,unit,multiplier_vs_discovery_sd,sum_beta,ci90_lo,ci90_hi,ci90_within_0.005,n_obs
+사후(post hoc) 탐색 분석의 독립 재현,abn_search,(a) discovery 1 SD (reported),1.0,0.0002598911439801136,-0.0011792835855082742,0.0016990658734685013,True,117218
+사후(post hoc) 탐색 분석의 독립 재현,abn_search,(b) confirm outside-window 1 SD,3.1493485046405576,0.0008184877856630946,-0.0037139749965676384,0.005350950567893828,False,117218
+사후(post hoc) 탐색 분석의 독립 재현,abn_search,(c) confirm outside-window IQR,0.47394152158396147,0.00012317320422413144,-0.0005589114568947812,0.000805257865343044,True,117218
+사후(post hoc) 탐색 분석의 독립 재현,abn_news,(a) discovery 1 SD (reported),1.0,-3.258635789408766e-06,-0.004278116429938355,0.004271599158359537,True,117218
+사후(post hoc) 탐색 분석의 독립 재현,abn_news,(b) confirm outside-window 1 SD,1.7535140217575198,-5.7140635485291554e-06,-0.007501737146608128,0.007490309019511069,False,117218
+사후(post hoc) 탐색 분석의 독립 재현,abn_news,(c) confirm outside-window IQR,0.654512986662033,-2.132819442969723e-06,-0.0028000827618468666,0.002795817122960927,True,117218
